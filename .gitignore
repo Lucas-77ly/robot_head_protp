@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime logs and temporary files
+*.log
+Log/
+logs/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Generated media and test outputs
+*.wav
+*.mp3
+*.mp4
+*.avi
+runs/
+output/
+outputs/
+face_test/
+
+# Large/generated model conversion outputs
+model_output*/
+calib*/
+*.onnx
+*.bin
+*.npy
+
+# Keep deployed model artifacts only when intentionally added.
+# If the company repo wants source-only, uncomment the next lines.
+# *.pt
+# *.hbm
